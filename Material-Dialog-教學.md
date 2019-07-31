@@ -16,7 +16,7 @@ ng g c OpenDialog
 
 # 新增 event binding 以觸發 dialog 的 button
 ```html
-// dialog.component.html
+<!-- dialog.component.html -->
 <button (click)="openDialog()">Open Dialog</button>
 ```
 
