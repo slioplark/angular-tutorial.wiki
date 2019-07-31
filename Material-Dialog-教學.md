@@ -9,7 +9,7 @@
   ]
 })
 ```
-因為 OpenDialogComponent 是**動態載入**的 component，所以需寫入 entryComponents 陣列
+因為 OpenDialogComponent 是「動態載入」的 component，所以需寫入 entryComponents 陣列
 
 # 依賴注入 MatDialog
 ```ts
@@ -29,4 +29,4 @@ openDialog() {
     });
   }
 ```
-透過 open 方法可**指定**開啟的 dialog component，也能設定 width 與傳入 component 的 data
+透過 open 方法可「指定」開啟的 dialog component，也能設定 width 與傳入 component 的 data
