@@ -1,0 +1,32 @@
+# 新增 OpenDialogComponent
+新增一個關於 dialog 的 component，當觸發 dialog 時，可以載入 OpenDialogComponent
+
+# 寫入 entryComponents
+```ts
+@NgModule({
+  entryComponents: [
+    OpenDialogComponent
+  ]
+})
+```
+因為 OpenDialogComponent 是*動態載入*的 component，所以需寫入 entryComponents 陣列
+
+# 依賴注入 MatDialog
+```ts
+constructor(private dialog: MatDialog) { }
+```
+
+# 觸發 dialog
+```ts
+openDialog() {
+    const dialogRef = this.dialog.open(OpenDialogComponent, {
+      width: '500px',
+      data: {}
+    });
+
+    dialogRef.afterClosed().subscribe(result => {
+      console.log('The dialog was closed');
+    });
+  }
+```
+透過 open 方法可*指定*開啟的 dialog component，也能設定 width 與傳入 component 的 data
