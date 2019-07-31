@@ -15,8 +15,8 @@ ng g c OpenDialog
 因為 OpenDialogComponent 是「動態載入」的 component，所以需寫入 entryComponents 陣列
 
 # 新增 event binding 以觸發 dialog 的 button
+`dialog.component.html`
 ```html
-<!-- dialog.component.html -->
 <button (click)="openDialog()">Open Dialog</button>
 ```
 
