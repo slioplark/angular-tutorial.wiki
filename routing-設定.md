@@ -22,3 +22,4 @@ const routes: Routes = [
   exports: [RouterModule]
 })
 ```
+為了提供其它 module 使用 routing，需將 RouterModule 放至 export 陣列
