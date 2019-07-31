@@ -7,6 +7,7 @@ const routes: Routes = [
   { path: 'content', component: ContentComponent }
 ];
 ```
+當 path 為 `content` 時，angular 將載入 `ContentComponent`
 
 # import routes
 ```ts
