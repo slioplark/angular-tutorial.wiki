@@ -1,4 +1,4 @@
-# 新增 DialogComponent 與 OpenDialogComponent
+# 新增 Dialog 與 OpenDialog Component
 ```
 ng g c Dialog
 ng g c OpenDialog
