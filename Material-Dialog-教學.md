@@ -3,8 +3,8 @@
 ng g c Dialog
 ng g c OpenDialog
 ```
-* DialogComponent：用來開啟 dialog 的 Component
-* OpenDialogComponent：當 dialog 被開啟時，會載入的 Component
+* DialogComponent：用來開啟 dialog 的 component
+* OpenDialogComponent：當 dialog 被開啟時，會載入的 component
 
 # 寫入 entryComponents
 ```ts
