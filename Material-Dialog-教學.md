@@ -22,11 +22,13 @@ ng g c OpenDialog
 
 # 依賴注入 MatDialog
 ```ts
+// dialog.component.ts
 constructor(private dialog: MatDialog) { }
 ```
 
 # 觸發 dialog
 ```ts
+// dialog.component.ts
 openDialog() {
     const dialogRef = this.dialog.open(OpenDialogComponent, {
       width: '500px',
