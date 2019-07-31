@@ -1,5 +1,5 @@
 # 新增 OpenDialogComponent
-```
+```cmd
 ng g c OpenDialog
 ```
 新增一個關於 dialog 的 component，當觸發 dialog 時，可以載入 OpenDialogComponent
