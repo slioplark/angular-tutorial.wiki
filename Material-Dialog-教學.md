@@ -1,8 +1,10 @@
-# 新增 OpenDialogComponent
+# 新增 DialogComponent 與 OpenDialogComponent
 ```
+ng g c Dialog
 ng g c OpenDialog
 ```
-新增一個關於 dialog 的 component，當觸發 dialog 時，可以載入 OpenDialogComponent
+* DialogComponent：用來開啟 dialog 的 Component
+* OpenDialogComponent：當 dialog 被開啟時，會載入的 Component
 
 # 寫入 entryComponents
 ```ts
