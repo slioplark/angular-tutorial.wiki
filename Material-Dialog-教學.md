@@ -23,14 +23,15 @@ ng g c OpenDialog
 ```
 * openDialog()：透過方法以觸發 dialog。
 
-# 傳 data 並開啟 dialog
+# DialogComponent 傳送 data 並開啟 dialog
 ### 1. 依賴注入 MatDialog
 ```ts
 constructor(private dialog: MatDialog) { }
 ```
 ### 2. 使用 open 方法
-主要有兩個參數，一個是開啟 dialog 的 component，另一個是 dialog 的「設定」參數。  
-> 設定參數是以「物件」格式傳入，可設定高度、寬度，或傳入 data 以顯示資料。  
+主要有兩個參數：
+* 載入 dialog 的 component，如 OpenDialogComponent
+* 設定 dialog 的 config 物件，含高度、寬度，或傳入 data 以顯示資料
 ```ts
 openDialog() {
     const dialogRef = this.dialog.open(OpenDialogComponent, {
@@ -42,4 +43,15 @@ openDialog() {
       console.log('The dialog was closed');
     });
   }
+```
+
+# OpenDialogComponent 接受 data 並顯示資料
+### 1. 依賴注入 MAT_DIALOG_DATA
+data 是來自於 DialogComponent 設定的 vaule。
+```ts
+constructor(@Inject(MAT_DIALOG_DATA) public data: any) { }
+```
+### 2. 使用 interpolation 在 html 顯示資料
+```html
+<h2 mat-dialog-title>{{ data.title }}</h2>
 ```
