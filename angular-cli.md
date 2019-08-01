@@ -1,3 +1,6 @@
+# 建立專案
+`ng new my-app --style=scss`
+
 # 新增 module
 `ng g m app`
 
