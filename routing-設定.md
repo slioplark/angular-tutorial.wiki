@@ -2,12 +2,12 @@
 `ng g m layout --routing`
 
 # 設定 routes 的 path 與 component
+當 path 為 `content` 時，angular 將載入 `ContentComponent`。
 ```ts
 const routes: Routes = [
   { path: 'content', component: ContentComponent }
 ];
 ```
-當 path 為 `content` 時，angular 將載入 `ContentComponent`
 
 # import routes
 ```ts
@@ -17,9 +17,9 @@ const routes: Routes = [
 ```
 
 # export RouterModule
+為了提供其它 module 使用 routing，需將 RouterModule 放至 export 陣列。
 ```ts
 @NgModule({
   exports: [RouterModule]
 })
 ```
-為了提供其它 module 使用 routing，需將 RouterModule 放至 export 陣列
