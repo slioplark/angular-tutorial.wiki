@@ -55,3 +55,17 @@ constructor(@Inject(MAT_DIALOG_DATA) public data: any) { }
 ```html
 <h2 mat-dialog-title>{{ data.title }}</h2>
 ```
+
+# 傳回關閉 dialog 後的結果
+透過 property binding 以 true 的結果傳回 OpenDialogComponent，如下：
+```html
+[mat-dialog-close]="true"
+```
+> mat-dialog-close 可協助 button 關閉 dialog 的 directive
+```html
+<mat-dialog-actions align="end">
+    <button mat-button mat-dialog-close>Cancel</button>
+    <button mat-button [mat-dialog-close]="true" cdkFocusInitial>Install</button>
+</mat-dialog-actions>
+```
+
