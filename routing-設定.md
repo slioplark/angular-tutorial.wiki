@@ -15,11 +15,3 @@ const routes: Routes = [
   imports: [RouterModule.forChild(routes)]
 })
 ```
-
-# export RouterModule
-為了提供其它 module 使用 routing，需將 RouterModule 放至 export 陣列。
-```ts
-@NgModule({
-  exports: [RouterModule]
-})
-```
