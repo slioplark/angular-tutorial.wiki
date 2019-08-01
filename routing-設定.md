@@ -15,3 +15,8 @@ const routes: Routes = [
   imports: [RouterModule.forChild(routes)]
 })
 ```
+
+# 加入 router 標籤
+```html
+<router-outlet></router-outlet>
+```
