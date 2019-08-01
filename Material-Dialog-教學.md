@@ -76,7 +76,7 @@ constructor(@Inject(MAT_DIALOG_DATA) public data: any) { }
 ```html
 [mat-dialog-close]="true"
 ```
-> mat-dialog-close 可協助 button 關閉 dialog 的 directive
+> mat-dialog-close 可協助 button 關閉 dialog
 ```html
 <mat-dialog-actions align="end">
     <button mat-button mat-dialog-close>Cancel</button>
