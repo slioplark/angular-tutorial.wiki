@@ -17,7 +17,6 @@ ng g c OpenDialog
 ```
 
 # DialogComponent 新增 click 事件的 button
-`dialog.component.html`
 ```html
 <button (click)="openDialog()">Open Dialog</button>
 ```
