@@ -16,7 +16,7 @@ ng g c OpenDialog
 })
 ```
 
-# 新增 click 事件的 button
+# DialogComponent 新增 click 事件的 button
 `dialog.component.html`
 ```html
 <button (click)="openDialog()">Open Dialog</button>
@@ -53,7 +53,22 @@ constructor(@Inject(MAT_DIALOG_DATA) public data: any) { }
 ```
 ### 2. 使用 interpolation 在 html 顯示資料
 ```html
-<h2 mat-dialog-title>{{ data.title }}</h2>
+{{ data.title }}
+```
+
+# 設計顯示 dialog 的結構
+```html
+<h2 mat-dialog-title>
+<!-- 標題 -->
+</h2>
+
+<mat-dialog-content class="mat-typography">
+<!-- 內容 -->
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+<!-- 按鈕 -->
+</mat-dialog-actions>
 ```
 
 # 傳回關閉 dialog 後的結果
