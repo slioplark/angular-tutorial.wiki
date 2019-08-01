@@ -7,6 +7,7 @@ ng g c OpenDialog
 * OpenDialogComponent：當 dialog 被開啟時，會載入的 component
 
 # 寫入 entryComponents
+因為 OpenDialogComponent 是「動態載入」的 component，所以需寫入 entryComponents 陣列。
 ```ts
 @NgModule({
   entryComponents: [
@@ -14,7 +15,6 @@ ng g c OpenDialog
   ]
 })
 ```
-因為 OpenDialogComponent 是「動態載入」的 component，所以需寫入 entryComponents 陣列
 
 # 新增 event binding 以觸發 dialog 的 button
 `dialog.component.html`
@@ -29,6 +29,7 @@ constructor(private dialog: MatDialog) { }
 ```
 
 # 觸發 dialog
+透過 open 方法可「指定」開啟的 dialog component，也能設定 width 與傳入 component 的 data。
 `dialog.component.ts`
 ```ts
 openDialog() {
@@ -42,4 +43,3 @@ openDialog() {
     });
   }
 ```
-透過 open 方法可「指定」開啟的 dialog component，也能設定 width 與傳入 component 的 data
