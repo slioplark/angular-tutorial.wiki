@@ -16,12 +16,6 @@ ng g c OpenDialog
 })
 ```
 
-# DialogComponent 新增 click 事件的 button
-```html
-<button (click)="openDialog()">Open Dialog</button>
-```
-* openDialog()：透過方法以觸發 dialog。
-
 # DialogComponent 傳送 data 並開啟 dialog
 ### 1. 依賴注入 MatDialog
 ```ts
@@ -42,6 +36,11 @@ openDialog() {
       console.log('The dialog was closed');
     });
   }
+```
+### 3. 新增 click 事件的 button
+透過 openDialog() 方法以開啟 dialog。
+```html
+<button (click)="openDialog()">Open Dialog</button>
 ```
 
 # OpenDialogComponent 接受 data 並顯示資料
