@@ -4,7 +4,7 @@ ng g c Dialog
 ng g c OpenDialog
 ```
 * DialogComponent：用來開啟 dialog 的 component
-* OpenDialogComponent：當 dialog 需開啟時，會載入的 component
+* OpenDialogComponent：當 dialog 被開啟時，便會載入的 component
 
 # 寫入 entryComponents
 因為 OpenDialogComponent 是「動態載入」的 component，所以需寫入 entryComponents 陣列。
@@ -14,6 +14,7 @@ ng g c OpenDialog
     OpenDialogComponent
   ]
 })
+export class MaterialModule { }
 ```
 
 # DialogComponent 傳送 data 並開啟 dialog
@@ -23,7 +24,7 @@ constructor(private dialog: MatDialog) { }
 ```
 ### 2. 使用 open 方法
 主要有兩個參數：
-* 載入 dialog 的 component，如 OpenDialogComponent
+* 載入 dialog 的 component，如 `OpenDialogComponent`
 * 設定 dialog 的 config 物件，含高度、寬度，或傳入 data 以顯示資料
 ```ts
 openDialog() {
