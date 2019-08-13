@@ -55,7 +55,8 @@ displayUserFn(item) {
 }
 ```
 ### 3. 針對 filter 進行例外處理
-在 filter 前，判斷 value 的型別是否為 string，否則後面無法對非 string 的變數進行 toLowerCase() 以發生無法預期的錯誤。
+在 filter 前，需判斷 value 的型別是否為 string，否則後面無法對非 string 的變數進行 toLowerCase() 以發生無法預期的錯誤。
+> 由於 autocomplete value 現在綁定的是 object，因此很有可能傳進一個非 string 的 value
 ```ts
 this.form.get('user').valueChanges.pipe(
     map(value => typeof value === 'string' ? value : value.name),
