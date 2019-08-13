@@ -19,7 +19,7 @@
     <input type="text" formControlName="user">
 </section>
 ```
-### 2. 利用 formBuilder 針對表單的 formControlName 建立關係，以取得 input 資訊
+### 2. 利用 formBuilder 針對表單的 formControlName 建立關係
 ```ts
 constructor(
     private formBuilder: FormBuilder
