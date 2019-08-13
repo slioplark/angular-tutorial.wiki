@@ -48,7 +48,7 @@ this.form.get('user').valueChanges.pipe(
     </mat-option>
 </mat-autocomplete>
 ```
-### 2. 新增 displayWithFn 方法
+### 2. 新增 displayUserFn 方法
 ```ts
 displayUserFn(item) {
     return item ? item.name : undefined;
