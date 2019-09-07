@@ -28,15 +28,15 @@ constructor(private dialog: MatDialog) { }
 * 設定 dialog 的 config 物件，含高度、寬度，或傳入 data 以顯示資料
 ```ts
 openDialog() {
-    const dialogRef = this.dialog.open(OpenDialogComponent, {
-      width: '500px',
-      data: { title: 'Install Angular' }
-    });
+  const dialogRef = this.dialog.open(OpenDialogComponent, {
+    width: '500px',
+    data: { title: 'Install Angular' }
+  });
 
-    dialogRef.afterClosed().subscribe(result => {
-      console.log('The dialog was closed');
-    });
-  }
+  dialogRef.afterClosed().subscribe(result => {
+    console.log('The dialog was closed');
+  });
+}
 ```
 ### 3. 新增 click 事件的 button
 透過 openDialog() 方法以開啟 dialog。
@@ -88,7 +88,7 @@ constructor(private dialogRef: MatDialogRef<OpenDialogComponent>) { }
 使用 dialogRef 的 close() 方法，把需傳回的結果作為「參數」傳入，並關閉 dialog。
 ```ts
 cancel() {
-    this.dialogRef.close(false);
+  this.dialogRef.close(false);
 }
 ```
 利用 click 事件觸發 cancel() 方法。
