@@ -71,15 +71,30 @@ constructor(@Inject(MAT_DIALOG_DATA) public data: any) { }
 ```
 
 # 傳回關閉 dialog 後的結果
-透過 property binding 以 true 的結果傳回 OpenDialogComponent，如下：
-```html
-[mat-dialog-close]="true"
-```
-> mat-dialog-close 可協助 button 關閉 dialog
+### 1. 使用 mat-dialog-close 方法
+透過 property binding 以 true 的結果傳回開啟 dialog 的組件(OpenDialogComponent)，如下：
 ```html
 <mat-dialog-actions align="end">
-    <button mat-button mat-dialog-close>Cancel</button>
     <button mat-button [mat-dialog-close]="true" cdkFocusInitial>Install</button>
 </mat-dialog-actions>
 ```
-
+> mat-dialog-close 是一個只能放在 button 標籤裡面的 directive。
+> 不但能協助 button 關閉 dialog，也能把「結果」傳回開啟 dialog 的組件。
+### 2. 使用 MatDialogRef 方法
+利用 click 事件觸發關閉 dialog 的行為，如下：
+```html
+<mat-dialog-actions align="end">
+    <button mat-button (click)="cancel()">Cancel</button>
+</mat-dialog-actions>
+```
+先「注入」 MatDialogRef，再把需傳回的結果(false)作為「參數」傳入 close() 方法即可。
+```ts
+export class OpenDialogComponent implements OnInit {
+  constructor(
+    private dialogRef: MatDialogRef<OpenDialogComponent>
+  ) { }
+  cancel() {
+    this.dialogRef.close(false);
+  }
+}
+```
