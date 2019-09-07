@@ -93,6 +93,7 @@ export class OpenDialogComponent implements OnInit {
   constructor(
     private dialogRef: MatDialogRef<OpenDialogComponent>
   ) { }
+
   cancel() {
     this.dialogRef.close(false);
   }
