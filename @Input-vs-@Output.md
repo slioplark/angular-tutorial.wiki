@@ -29,7 +29,7 @@ ngOnChanges(changes: SimpleChanges) {
 ```ts
 this.statusChange.emit('value');
 ```
-在 html 可透過 event binding 來取得「子組件」emit 後的資料。
+在 html 可透過 event binding 來取得「子組件」發射後的資料。
 > 作為參數的 $event 其實就是傳入「父組件」的資料。
 ```html
 <app (statusChange)="onStatusChange($event)"></app>
