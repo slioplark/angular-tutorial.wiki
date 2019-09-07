@@ -81,21 +81,19 @@ constructor(@Inject(MAT_DIALOG_DATA) public data: any) { }
 > mat-dialog-close 是一個只能放在 button 標籤裡面的 directive。
 > 不但能協助 button 關閉 dialog，也能把「結果」傳回開啟 dialog 的組件。
 ### 2. 使用 MatDialogRef 方法
-利用 click 事件觸發關閉 dialog 的行為，如下：
+依賴注入 MatDialogRef，並在「泛型」加入對應的 dialog 組件。
+```ts
+constructor(private dialogRef: MatDialogRef<OpenDialogComponent>) { }
+```
+使用 dialogRef 的 close() 方法，把需傳回的結果作為「參數」傳入，並關閉 dialog。
+```ts
+cancel() {
+    this.dialogRef.close(false);
+  }
+```
+利用 click 事件觸發 cancel() 方法。
 ```html
 <mat-dialog-actions align="end">
     <button mat-button (click)="cancel()">Cancel</button>
 </mat-dialog-actions>
-```
-先「注入」 MatDialogRef，再把需傳回的結果(false)作為「參數」傳入 close() 方法即可。
-```ts
-export class OpenDialogComponent implements OnInit {
-  constructor(
-    private dialogRef: MatDialogRef<OpenDialogComponent>
-  ) { }
-
-  cancel() {
-    this.dialogRef.close(false);
-  }
-}
 ```
