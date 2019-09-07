@@ -11,6 +11,14 @@
 ```html
 <app [status]="'value'"></app>
 ```
+每當 @Input 有值的「變化」時，可透過 ngOnChanges 進行偵測，其中「參數 changes」可取得 @Input「變化前」與「變化後」的值。
+```ts
+ngOnChanges(changes: SimpleChanges) {
+  if (changes['status'] && changes['status'].currentValue) {
+    // do something
+  }
+}
+```
 
 # @Output 基本用法
 使用 @Output() 宣告一個 EventEmitter，作為一個可傳入「父組件」的事件發射器。
