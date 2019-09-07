@@ -89,7 +89,7 @@ constructor(private dialogRef: MatDialogRef<OpenDialogComponent>) { }
 ```ts
 cancel() {
     this.dialogRef.close(false);
-  }
+}
 ```
 利用 click 事件觸發 cancel() 方法。
 ```html
