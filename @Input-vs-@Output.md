@@ -11,6 +11,8 @@
 ```html
 <app [status]="'value'"></app>
 ```
+
+# @Input 值的變化
 每當 @Input 有值的「變化」時，可透過 ngOnChanges 進行偵測，其中「參數 changes」可取得 @Input「變化前」與「變化後」的值。
 ```ts
 ngOnChanges(changes: SimpleChanges) {
