@@ -62,8 +62,8 @@ this.table.data = value;
 ```ts
 @ViewChild(MatSort, { static: true }) sort: MatSort;
 ```
-### 2. 資料綁定
-透過 table 的「sort 屬性」與上述的「sort 變數」進行資料綁定，以提供 table 的排序功能。
+### 2. 排序綁定
+透過 table 的「sort 屬性」與上述的「sort 變數」進行排序綁定，以提供 table 排序功能。
 ```ts
 this.table.sort = this.sort;
 ```
