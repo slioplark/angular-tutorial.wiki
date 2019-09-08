@@ -1,4 +1,4 @@
-# 什麼是 @Input @Output?
+# 什麼是 @Input ? @Output 是什麼 ?
 * @Input：「父組件」傳「子組件」的行為。
 * @Output：「子組件」傳「父組件」的行為。
 
