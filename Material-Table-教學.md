@@ -7,7 +7,7 @@ displayedColumns: Array<string> = ['id', 'name'];
 
 ### 2. 使用 matColumnDef 定義欄位
 在 html 中，必須要有可對應 `displayedColumns` 的欄位，否則 table 無法正常顯示。
-* matColumnDef：對應 displayedColumns 的元素名稱
+* matColumnDef：對應 `displayedColumns` 的元素名稱
 * th 標籤：顯示欄位名稱
 ```html
 <!-- Id Column -->
