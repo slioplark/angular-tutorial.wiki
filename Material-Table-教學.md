@@ -26,7 +26,8 @@ displayedColumns: Array<string> = ['id', 'name'];
 ```ts
 table = new MatTableDataSource<any>();
 ```
-### 2. 透過 table 的屬性(data)賦值
+### 2. 資料綁定
+透過 table 的「data 屬性」進行資料綁定，以提供 table 顯示的資料。
 ```ts
 this.table.data = value;
 ```
@@ -53,6 +54,28 @@ this.table.data = value;
     <ng-container matColumnDef="name">
         <th mat-header-cell *matHeaderCellDef> Name </th>
         <td mat-cell *matCellDef="let row"> {{ row.name }} </td>
+    </ng-container>
+</table>
+```
+# 排序功能
+### 1. 使用 @ViewChild 取得排序功能
+```ts
+@ViewChild(MatSort, { static: true }) sort: MatSort;
+```
+### 2. 資料綁定
+透過 table 的「sort 屬性」與上述的「sort 變數」進行資料綁定，以提供 table 的排序功能。
+```ts
+this.table.sort = this.sort;
+```
+### 3. 加入排序相關的 directive
+* matSort：用於 table 標籤的 directive
+* mat-sort-header：用於 th 標籤的 directive
+```html
+<table mat-table [dataSource]="table" matSort>
+    <!-- Id Column -->
+    <ng-container matColumnDef="id">
+        <th mat-header-cell *matHeaderCellDef mat-sort-header> Id </th>
+        <td mat-cell *matCellDef="let row"> {{ row.id }} </td>
     </ng-container>
 </table>
 ```
