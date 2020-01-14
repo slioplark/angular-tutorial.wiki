@@ -37,6 +37,30 @@ const routes: Routes = [
 export class LayoutRoutingModule { }
 ```
 
+# 設定 nested routes
+若 route 為多層結構的話，可使用 `children` 方法設定下一層 route。
+```ts
+const routes: Routes = [
+  {
+    path: 'content',
+    component: ContentComponent,
+    children: [
+      {
+        path: 'layout',
+        loadChildren: () => import('./layout/layout.module').then(m => m.LayoutModule)
+      }
+    ]
+  }
+];
+
+@NgModule({
+  imports: [RouterModule.forChild(routes)],
+  exports: [RouterModule]
+})
+export class LayoutRoutingModule { }
+```
+
+
 # 載入路由 module
 在 LayoutModule 載入已設定完成的路由 module，如 `LayoutRoutingModule`
 ```ts
