@@ -77,3 +77,22 @@ angular 會依據「路由」將對應的 component 的 html 取代 `router-outl
 ```html
 <router-outlet></router-outlet>
 ```
+
+# 設定 routerLink
+引入 RouterModule
+```ts
+@NgModule({
+  imports: [
+    RouterModule
+  ],
+  exports: [
+    RouterModule
+  ]
+})
+export class SharedModule { }
+```
+
+在標籤上加入 routerLink，並「點擊」進行路由切換
+```html
+<a routerLink="/">Home</a>
+```
